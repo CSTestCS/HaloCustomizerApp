@@ -1,8 +1,0 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <!-- original helmet glyph -->
-    <path android:fillColor="#3E4A3A" android:pathData="M54,24C42,24 35,31 34,42L33,60L38,72L46,80L62,80L70,72L75,60L74,42C73,31 66,24 54,24Z"/>
-    <path android:fillColor="#5FD3FF" android:pathData="M38,48L70,48L68,60L60,64L48,64L40,60Z"/>
-    <path android:fillColor="#FFFFFF" android:fillAlpha="0.45" android:pathData="M41,50L54,50L50,56L42,56Z"/>
-    <path android:fillColor="#22291F" android:pathData="M46,80L62,80L60,86L48,86Z"/>
-</vector>
